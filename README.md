@@ -13,7 +13,7 @@ A base utilizada contém 428 pedidos e 8 colunas com informações sobre datas, 
 ## 3. Perguntas de negócio
 
 - Qual canal de venda gera maior faturamento?
-- Clientes que utilizam cupons apresentam valores de compras diferentes?
+- Pedidos com e sem uso de cupons apresentam valores de compras diferentes?
 - Qual cidade apresenta maior quantidade de pedidos e faturamento?
 
 ## 4. Tratamento dos dados
