@@ -39,4 +39,4 @@ A análise permitiu conhecer melhor os resultados das vendas da loja, identifica
 
 ## 8. Integrantes
 
-- [Nome dos integrantes]
+- Dayane Baima Cruz
